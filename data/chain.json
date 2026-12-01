@@ -358,8 +358,8 @@
         {
           "name": "上游材料",
           "nodes": [
-            {"code": "1815", "name": "富喬", "role": "低介電玻纖布，AI 板材的隱形瓶頸", "purity": 4, "bottleneck": 5, "subst": 2, "kind": "company"},
-            {"code": "1802", "name": "台玻", "role": "玻纖布，高階產能吃緊看到 2027 年底", "purity": 2, "bottleneck": 5, "subst": 2, "kind": "company"},
+            {"code": "1815", "name": "富喬", "role": "低介電玻纖布，AI 板材的隱形瓶頸", "purity": 4, "bottleneck": 5, "subst": 2, "kind": "company", "checked": "2026-12-01"},
+            {"code": "1802", "name": "台玻", "role": "高階玻璃纖維布；公司於2026年6月預估供不應求至2027年底", "purity": 2, "bottleneck": 5, "subst": 2, "kind": "company", "checked": "2026-12-01"},
             {"code": "5475", "name": "德宏", "role": "玻纖與樹脂材料", "purity": 3, "bottleneck": 3, "subst": 3, "kind": "company"},
             {"code": "8358", "name": "金居", "role": "高階銅箔", "purity": 3, "bottleneck": 4, "subst": 2, "kind": "company"}
           ]
@@ -415,7 +415,7 @@
             {"code": "8210", "name": "勤誠", "role": "伺服器機殼市占領先", "purity": 5, "bottleneck": 3, "subst": 3, "kind": "company"},
             {"code": "3693", "name": "營邦", "role": "伺服器機殼", "purity": 4, "bottleneck": 2, "subst": 4, "kind": "company"},
             {"code": "3013", "name": "晟銘電", "role": "機櫃與水冷機箱代工，廣達體系主力", "purity": 4, "bottleneck": 3, "subst": 3, "kind": "company"},
-            {"code": "2059", "name": "川湖", "role": "伺服器滑軌，毛利率高且市占集中", "purity": 4, "bottleneck": 5, "subst": 1, "kind": "company"},
+            {"code": "2059", "name": "川湖", "role": "伺服器滑軌，毛利率高且市占集中", "purity": 4, "bottleneck": 5, "subst": 1, "kind": "company", "checked": "2026-12-01"},
             {"code": "6584", "name": "南俊國際", "role": "伺服器滑軌，打入美系 CSP 的第二來源", "purity": 4, "bottleneck": 3, "subst": 3, "kind": "company"}
           ]
         },
@@ -501,7 +501,7 @@
           "name": "電線電纜",
           "nodes": [
             {"code": "1605", "name": "華新", "role": "電纜與不鏽鋼", "purity": 1, "bottleneck": 3, "subst": 3, "kind": "company", "checked": "2026-11-02"},
-            {"code": "1609", "name": "大亞", "role": "電線電纜與綠能", "purity": 1, "bottleneck": 2, "subst": 4, "kind": "company"}
+            {"code": "1609", "name": "大亞", "role": "電線電纜與綠能", "purity": 1, "bottleneck": 2, "subst": 4, "kind": "company", "checked": "2026-12-01"}
           ]
         },
         {
@@ -564,7 +564,7 @@
         {
           "name": "機器人與自動化",
           "nodes": [
-            {"code": "2049", "name": "上銀", "role": "滾珠螺桿與線性傳動，人形機器人關鍵件", "purity": 2, "bottleneck": 4, "subst": 2, "kind": "company"},
+            {"code": "2049", "name": "上銀", "role": "滾珠螺桿與線性傳動，人形機器人關鍵件", "purity": 2, "bottleneck": 4, "subst": 2, "kind": "company", "checked": "2026-12-01"},
             {"code": "1597", "name": "直得", "role": "線性滑軌", "purity": 2, "bottleneck": 3, "subst": 3, "kind": "company", "checked": "2026-11-02"},
             {"code": "2359", "name": "所羅門", "role": "機器視覺與 AI 取放", "purity": 3, "bottleneck": 3, "subst": 3, "kind": "company"},
             {"code": "6188", "name": "廣明", "role": "協作機器人", "purity": 2, "bottleneck": 3, "subst": 3, "kind": "company"},
