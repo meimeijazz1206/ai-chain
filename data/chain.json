@@ -393,7 +393,7 @@
           "name": "AI 伺服器 ODM",
           "nodes": [
             {"code": "RACK", "name": "機櫃級系統", "ext": true, "kind": "standard", "role": "交付單位已從單台伺服器變成整座液冷機櫃，數十顆 GPU 與 CPU 一起出貨。機櫃、網路、電力、散熱因此都是一級節點，不是伺服器的配件"},
-            {"code": "2317", "name": "鴻海", "role": "橫跨機櫃組裝、零組件與電動車，AI 占比正在快速拉升", "purity": 3, "bottleneck": 3, "subst": 3, "cross": ["L6", "L7", "L9"], "kind": "company"},
+            {"code": "2317", "name": "鴻海", "role": "橫跨機櫃組裝、零組件與電動車，AI 占比正在快速拉升", "purity": 3, "bottleneck": 3, "subst": 3, "cross": ["L6", "L7", "L9"], "kind": "company", "checked": "2026-12-02"},
             {"code": "2382", "name": "廣達", "role": "AI 伺服器 ODM，雲端客戶最分散", "purity": 4, "bottleneck": 3, "subst": 3, "cross": ["L6", "L9"], "kind": "company"},
             {"code": "3231", "name": "緯創", "role": "GPU 主板與模組，超微與輝達雙線", "purity": 4, "bottleneck": 3, "subst": 3, "cross": ["L6", "L9"], "kind": "company"},
             {"code": "6669", "name": "緯穎", "role": "白牌伺服器，純度最高的 CSP 直供", "purity": 5, "bottleneck": 3, "subst": 3, "kind": "company"},
@@ -463,7 +463,7 @@
         {
           "name": "電源供應",
           "nodes": [
-            {"code": "2308", "name": "台達電", "role": "電源與散熱整合，橫跨多層但 AI 占比仍在爬升", "purity": 3, "bottleneck": 4, "subst": 2, "cross": ["L7", "L8", "L9"], "kind": "company"},
+            {"code": "2308", "name": "台達電", "role": "電源與散熱整合，橫跨多層但 AI 占比仍在爬升", "purity": 3, "bottleneck": 4, "subst": 2, "cross": ["L7", "L8", "L9"], "kind": "company", "checked": "2026-12-02"},
             {"code": "2301", "name": "光寶科", "role": "伺服器電源第二大", "purity": 3, "bottleneck": 3, "subst": 3, "cross": ["L7", "L9"], "kind": "company"},
             {"code": "6282", "name": "康舒", "role": "伺服器與工業電源", "purity": 3, "bottleneck": 2, "subst": 4, "kind": "company"},
             {"code": "6412", "name": "群電", "role": "電源供應器", "purity": 2, "bottleneck": 2, "subst": 4, "kind": "company"},
@@ -574,7 +574,7 @@
         {
           "name": "工業邊緣與車用",
           "nodes": [
-            {"code": "2231", "name": "為升", "role": "車用感測", "purity": 1, "bottleneck": 2, "subst": 4, "kind": "company"},
+            {"code": "2231", "name": "為升", "role": "車用感測", "purity": 1, "bottleneck": 2, "subst": 4, "kind": "company", "checked": "2026-12-02"},
             {"code": "3552", "name": "同致", "role": "車用輔助駕駛", "purity": 1, "bottleneck": 2, "subst": 4, "kind": "company"},
             {"code": "2395", "name": "研華", "role": "工業電腦市占領先，邊緣推論落地主力", "purity": 2, "bottleneck": 3, "subst": 3, "cross": ["L6", "L9"], "kind": "company"},
             {"code": "6414", "name": "樺漢", "role": "工業電腦與系統整合，鴻海體系", "purity": 2, "bottleneck": 2, "subst": 4, "cross": ["L6", "L9"], "kind": "company"},
