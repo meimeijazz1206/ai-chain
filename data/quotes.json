@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25 01:23",
+ "updatedAt": "2026-12-26 01:18",
  "source": "臺灣證券交易所、證券櫃檯買賣中心開放資料",
  "quotes": {
   "1503": {
@@ -1657,7 +1657,7 @@
    "grossPct": 30.86,
    "opPct": 17.83,
    "finPeriod": "2026Q3",
-   "mktcapB": 2295,
+   "mktcapB": 2297,
    "revMonth": "2026-11",
    "revYoy": 68.9,
    "revYoy3m": 62.5
